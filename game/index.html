@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Banner — Turn-Based Tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Tidebound Banner: grid tactics with terrain cover, six classes,
+     movement/attack overlays, damage preview with miss reasons,
+     telegraphed enemy intents, initiative order, combinable abilities,
+     three campaign missions (rout / seize / defend), stars, undo. -->
+<main>
+  <canvas id="game" width="1280" height="720" aria-label="Tidebound Banner tactics battlefield"></canvas>
+  <p class="keys">Mouse + keyboard: click unit · Tab cycle · Enter confirm attack · Esc cancel · E end turn · D danger zone · M mute</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
